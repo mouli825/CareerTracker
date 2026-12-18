@@ -131,8 +131,6 @@ AI tools were used as development assistance for understanding concepts, debuggi
 
 ## Code0 Development Experience
 
-## Code0 Development Experience
-
 Code0 was used as an AI-assisted development tool during the development and quality review of CareerTrack. Its suggestions were reviewed, independently verified, and selectively implemented.
 
 ### Activity 1: Project Architecture Analysis
