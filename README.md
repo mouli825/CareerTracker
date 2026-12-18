@@ -24,7 +24,7 @@ CareerTrack is a MERN stack web application that helps users organize, track, an
 - Vite
 - Axios
 - Chart.js
-- React Chart.js 2
+- react Chart.js 2
 - CSS
 
 **Backend**
@@ -159,8 +159,17 @@ Code0 was used as an AI-assisted development tool during the development and qua
 **Overall Experience:** Code0 helped identify potential defects and provided implementation suggestions. All selected changes were reviewed and tested by me before being committed to the GitHub repository.
 
 ## Screenshots
+### Dashboard
+![Dashboard](Screenshots/Dashboard.png)
 
-Screenshots of the application will be added here.
+### Applications
+![Applications](Screenshots/application.png)
+
+### Application Form
+![Application Form](Screenshots/application-form.png)
+
+### Application Details
+![Application Details](Screenshots/application-details.png)
 
 ## Future Improvements
 
